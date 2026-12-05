@@ -7,26 +7,28 @@
 
 ## 一、订阅地址（复制其中一个）
 
-**首选（国内快，实时回源）**
+**首选（国内直连，实测 1.4s，实时回源）**
 
 ```
-https://ghfast.top/https://raw.githubusercontent.com/twh808/iptv-live/main/output/live.txt
+https://gh-proxy.com/https://raw.githubusercontent.com/twh808/iptv-live/main/output/live.txt
 ```
 
 **备用线路**
 
 ```
-https://raw.gitmirror.com/twh808/iptv-live/main/output/live.txt
-https://gh-proxy.com/https://raw.githubusercontent.com/twh808/iptv-live/main/output/live.txt
+https://cdn.jsdelivr.net/gh/twh808/iptv-live@main/output/live.txt
 https://raw.githubusercontent.com/twh808/iptv-live/main/output/live.txt
 ```
+
+> jsDelivr 有缓存，更新会比实际晚几小时；日常用第一条即可。
+> `ghfast.top`、`raw.gitmirror.com` 2026-12 实测已不可用，别用。
 
 **m3u 格式**（部分播放器用得上，把上面地址里的 `live.txt` 换成 `live.m3u`）
 
 **全量版**（1575 个频道，含各县市小台，列表较长）
 
 ```
-https://ghfast.top/https://raw.githubusercontent.com/twh808/iptv-live/main/output/live_full.txt
+https://gh-proxy.com/https://raw.githubusercontent.com/twh808/iptv-live/main/output/live_full.txt
 ```
 
 > 建议先用 `live.txt`。它只保留央视频道、卫视、赣州、江西、体育、影视、少儿、纪录、新闻、港澳台这几类，打开快、不臃肿。
