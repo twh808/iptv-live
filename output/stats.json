@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-05 22:11:34",
+  "updated": "2026-12-05 22:53:39",
   "channels": 1575,
-  "channels_featured": 271,
+  "channels_featured": 272,
   "lines_full": 3135,
   "groups": {
     "央视频道": 30,
-    "卫视频道": 46,
+    "卫视频道": 47,
     "赣州频道": 5,
     "江西频道": 15,
     "体育频道": 34,
@@ -17,11 +17,11 @@
   },
   "groups_full": {
     "央视频道": 30,
-    "卫视频道": 46,
+    "卫视频道": 47,
     "赣州频道": 5,
     "江西频道": 15,
     "体育频道": 34,
-    "影视剧场": 155,
+    "影视剧场": 154,
     "少儿频道": 33,
     "纪录频道": 9,
     "新闻频道": 123,
@@ -32,84 +32,84 @@
     {
       "id": "fanmingming",
       "ok": true,
-      "mode": "cache",
+      "mode": "live",
       "count": 94,
-      "seconds": 5.0
+      "seconds": 0.1
     },
     {
       "id": "guovin",
       "ok": true,
       "mode": "live",
       "count": 1619,
-      "seconds": 6.0
+      "seconds": 0.1
     },
     {
       "id": "vbsky",
       "ok": true,
       "mode": "live",
       "count": 312,
-      "seconds": 2.3
+      "seconds": 0.1
     },
     {
       "id": "yuechan",
       "ok": true,
-      "mode": "cache",
+      "mode": "live",
       "count": 96,
-      "seconds": 5.0
+      "seconds": 0.1
     },
     {
       "id": "liuyi",
       "ok": true,
       "mode": "live",
       "count": 256,
-      "seconds": 0.6
+      "seconds": 0.1
     },
     {
       "id": "gitee-jx",
       "ok": true,
       "mode": "live",
       "count": 602,
-      "seconds": 0.7
+      "seconds": 6.8
     },
     {
       "id": "yang",
       "ok": true,
       "mode": "live",
       "count": 123,
-      "seconds": 3.4
+      "seconds": 0.1
     },
     {
       "id": "supprise",
       "ok": true,
-      "mode": "cache",
+      "mode": "live",
       "count": 937,
-      "seconds": 5.0
+      "seconds": 0.1
     },
     {
       "id": "datashare",
       "ok": true,
-      "mode": "cache",
+      "mode": "live",
       "count": 442,
-      "seconds": 5.0
+      "seconds": 0.2
     },
     {
       "id": "iptv-org",
       "ok": true,
-      "mode": "cache",
+      "mode": "live",
       "count": 518,
-      "seconds": 5.0
+      "seconds": 0.2
     },
     {
       "id": "zwc",
       "ok": true,
-      "mode": "cache",
+      "mode": "live",
       "count": 30,
-      "seconds": 5.0
+      "seconds": 0.1
     }
   ],
   "probe": {
-    "mode": "loose",
-    "active": true
+    "mode": "off",
+    "active": false
   },
-  "build_seconds": 337.8
+  "build_seconds": 8.0
 }
