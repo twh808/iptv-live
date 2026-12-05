@@ -80,11 +80,11 @@ CGTN 阿语,http://hlsztemgsplive.miguvideo.com:8080/envivo_v/SD/cctv/alabo/1000
 香港卫视,http://cctvtxyh5c.liveplay.myqcloud.com/cstv/xianggangweishi_2/index.m3u8#https://stream1.freetv.fun/5335c88a9a7d8b74173b491f480d4f94e8d3bd596af54478106aa2399e6c7917.ctv#https://stream1.freetv.fun/c751876ae5ceaa0d82b5cf2badc152342aa92a4b45bf504d12ee45966b2fc644.ctv#https://stream1.freetv.fun/5335c88a9a7d8b74173b491f480d4f94e8d3bd596af54478106aa2399e6c7917.m3u8#https://stream1.freetv.fun/ae7eaf28d8610cdc1651ef6a1f7dbb24b49c5a87627d0d881330afaea37a1616.m3u8
 
 赣州频道,#genre#
-赣县综合,http://115.150.63.77:9902/tsfile/live/0001_46.m3u8
 赣州新闻综合,http://115.150.63.77:9902/tsfile/live/0001_50.m3u8
 赣州公共,http://115.150.63.77:9902/tsfile/live/0001_51.m3u8
 赣州教育,http://115.150.63.77:9902/tsfile/live/0001_52.m3u8
 章贡综合,http://115.150.63.77:9902/tsfile/live/0001_53.m3u8
+赣县综合,http://115.150.63.77:9902/tsfile/live/0001_46.m3u8
 
 江西频道,#genre#
 南昌-1 新闻综合,http://116.162.6.191/live.nctv.net.cn/live/nctv1.m3u8

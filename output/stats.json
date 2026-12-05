@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 22:53:39",
+  "updated": "2026-12-05 22:58:01",
   "channels": 1575,
   "channels_featured": 272,
   "lines_full": 3135,
@@ -41,7 +41,7 @@
       "ok": true,
       "mode": "live",
       "count": 1619,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "id": "vbsky",
@@ -69,7 +69,7 @@
       "ok": true,
       "mode": "live",
       "count": 602,
-      "seconds": 6.8
+      "seconds": 6.2
     },
     {
       "id": "yang",
@@ -90,14 +90,14 @@
       "ok": true,
       "mode": "live",
       "count": 442,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "id": "iptv-org",
       "ok": true,
       "mode": "live",
       "count": 518,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "id": "zwc",
@@ -111,5 +111,5 @@
     "mode": "off",
     "active": false
   },
-  "build_seconds": 8.0
+  "build_seconds": 7.5
 }
