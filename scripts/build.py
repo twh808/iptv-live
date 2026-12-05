@@ -205,8 +205,20 @@ def sort_key_for_channel(name: str, category: str, order_map: dict):
             return (0, base, 1 if m.group(2) else 0, name)
         return (0, 99, 0, name)
     if category == "赣州频道":
-        gz_order = ["赣州新闻综合", "赣州公共", "赣州教育", "章贡综合", "赣县综合"]
-        return (2, gz_order.index(name) if name in gz_order else 99, 0, name)
+        n = (name or "").strip()
+        if "新闻综合" in n:
+            rank = 0
+        elif "公共" in n:
+            rank = 1
+        elif "教育" in n or "科教" in n:
+            rank = 2
+        elif "章贡" in n:
+            rank = 3
+        elif "赣县" in n:
+            rank = 4
+        else:
+            rank = 9
+        return (2, rank, 0, n)
     if category == "卫视频道":
         return (1, order_map.get(name, 999), 0, name)
     return (3, order_map.get(name, 999), 0, name)
@@ -404,6 +416,10 @@ def main():
         for name, es in by_name.items()
     }
     for g in list(grouped_main.keys()):
+        if g == "赣州频道":
+            grouped_main[g].sort(key=lambda kv: sort_key_for_channel(kv[0], g, {}))
+            grouped_full[g].sort(key=lambda kv: sort_key_for_channel(kv[0], g, {}))
+            continue
         grouped_main[g].sort(
             key=lambda kv: (
                 0 if alive_map.get(kv[0]) else 1,
