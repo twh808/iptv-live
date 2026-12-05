@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 23:40:51",
+  "updated": "2026-12-05 23:42:55",
   "channels": 1650,
   "channels_featured": 164,
   "lines_full": 3236,
@@ -33,7 +33,7 @@
       "ok": true,
       "mode": "live",
       "count": 94,
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "id": "guovin",
@@ -61,21 +61,21 @@
       "ok": true,
       "mode": "live",
       "count": 256,
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "id": "gitee-jx",
       "ok": true,
       "mode": "live",
       "count": 602,
-      "seconds": 9.6
+      "seconds": 7.2
     },
     {
       "id": "yang",
       "ok": true,
       "mode": "live",
       "count": 123,
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "id": "supprise",
@@ -89,14 +89,14 @@
       "ok": true,
       "mode": "live",
       "count": 442,
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "id": "shanzhibulin",
       "ok": true,
       "mode": "live",
       "count": 279,
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "id": "kimentanm",
@@ -117,12 +117,12 @@
       "ok": true,
       "mode": "live",
       "count": 30,
-      "seconds": 0.1
+      "seconds": 0.0
     }
   ],
   "probe": {
     "mode": "off",
     "active": false
   },
-  "build_seconds": 10.5
+  "build_seconds": 7.7
 }
