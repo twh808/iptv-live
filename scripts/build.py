@@ -263,6 +263,7 @@ def main():
     ap.add_argument("--timeout", type=float, default=4.0)
     ap.add_argument("--skip-source", default="", help="逗号分隔，跳过的源 id")
     ap.add_argument("--allow-rtp", action="store_true", help="保留 rtp/udp 组播源（需自备 udpxy）")
+    ap.add_argument("--strict-featured", action="store_true", help="精选只保留实测可播频道，并更新白名单")
     args = ap.parse_args()
 
     t_start = time.time()
@@ -376,7 +377,7 @@ def main():
     logos: dict[str, str] = {}
 
     def pick(es: list[Entry], limit: int):
-        es = sorted(es, key=lambda x: -x.score)
+        es = sorted(es, key=lambda x: (0 if x.verified else 1, -x.score))
         out: list[Entry] = []
         hosts = set()
         # 优先保证不同 host，避免同一台服务器多线路
@@ -438,9 +439,26 @@ def main():
     ]
 
     log("== 5/5 输出 ==")
+    # 精选白名单：只保留实测可播的频道，避免用户点开一片转圈
+    wl_path = ROOT / "config" / "verified_channels.json"
+    whitelist: set[str] = set()
+    if args.strict_featured:
+        whitelist = {n for n, es in by_name.items() if any(e.verified for e in es)}
+        wl_path.write_text(json.dumps(sorted(whitelist), ensure_ascii=False, indent=1), encoding="utf-8")
+        log(f"  严格模式：实测可播 {len(whitelist)} 个频道，白名单已更新")
+    elif wl_path.exists():
+        try:
+            whitelist = set(json.loads(wl_path.read_text(encoding="utf-8")))
+            log(f"  精选白名单 {len(whitelist)} 个频道")
+        except Exception:
+            whitelist = set()
+    pinned_names = {n for n, es in by_name.items() if any(e.source_id == "pinned" for e in es)}
+
     featured: dict[str, list] = {}
     for g in order:
         items = grouped_main.get(g) or []
+        if whitelist:
+            items = [x for x in items if x[0] in whitelist or x[0] in pinned_names]
         if not items:
             continue
         if g in FEATURED_ALWAYS:
