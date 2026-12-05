@@ -1,0 +1,115 @@
+{
+  "updated": "2026-12-05 22:11:34",
+  "channels": 1575,
+  "channels_featured": 271,
+  "lines_full": 3135,
+  "groups": {
+    "央视频道": 30,
+    "卫视频道": 46,
+    "赣州频道": 5,
+    "江西频道": 15,
+    "体育频道": 34,
+    "影视剧场": 60,
+    "少儿频道": 33,
+    "纪录频道": 9,
+    "新闻频道": 30,
+    "港澳台": 9
+  },
+  "groups_full": {
+    "央视频道": 30,
+    "卫视频道": 46,
+    "赣州频道": 5,
+    "江西频道": 15,
+    "体育频道": 34,
+    "影视剧场": 155,
+    "少儿频道": 33,
+    "纪录频道": 9,
+    "新闻频道": 123,
+    "港澳台": 9,
+    "其他频道": 1116
+  },
+  "sources": [
+    {
+      "id": "fanmingming",
+      "ok": true,
+      "mode": "cache",
+      "count": 94,
+      "seconds": 5.0
+    },
+    {
+      "id": "guovin",
+      "ok": true,
+      "mode": "live",
+      "count": 1619,
+      "seconds": 6.0
+    },
+    {
+      "id": "vbsky",
+      "ok": true,
+      "mode": "live",
+      "count": 312,
+      "seconds": 2.3
+    },
+    {
+      "id": "yuechan",
+      "ok": true,
+      "mode": "cache",
+      "count": 96,
+      "seconds": 5.0
+    },
+    {
+      "id": "liuyi",
+      "ok": true,
+      "mode": "live",
+      "count": 256,
+      "seconds": 0.6
+    },
+    {
+      "id": "gitee-jx",
+      "ok": true,
+      "mode": "live",
+      "count": 602,
+      "seconds": 0.7
+    },
+    {
+      "id": "yang",
+      "ok": true,
+      "mode": "live",
+      "count": 123,
+      "seconds": 3.4
+    },
+    {
+      "id": "supprise",
+      "ok": true,
+      "mode": "cache",
+      "count": 937,
+      "seconds": 5.0
+    },
+    {
+      "id": "datashare",
+      "ok": true,
+      "mode": "cache",
+      "count": 442,
+      "seconds": 5.0
+    },
+    {
+      "id": "iptv-org",
+      "ok": true,
+      "mode": "cache",
+      "count": 518,
+      "seconds": 5.0
+    },
+    {
+      "id": "zwc",
+      "ok": true,
+      "mode": "cache",
+      "count": 30,
+      "seconds": 5.0
+    }
+  ],
+  "probe": {
+    "mode": "loose",
+    "active": true
+  },
+  "build_seconds": 337.8
+}

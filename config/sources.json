@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "updated": "2026-12-05",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+  "sources": [
+    {
+      "id": "local-gateway",
+      "name": "赣州本地 IPTV 网关",
+      "url": "",
+      "format": "none",
+      "priority": 100,
+      "region": "JX",
+      "note": "本地低延迟源，由 pinned.json 直接写入，构建时不抓取"
+    },
+    {
+      "id": "fanmingming",
+      "name": "fanmingming/live",
+      "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u",
+      "format": "m3u",
+      "priority": 82,
+      "region": "CN",
+      "note": "高码率直连源"
+    },
+    {
+      "id": "guovin",
+      "name": "Guovin/iptv-api",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+      "format": "m3u",
+      "priority": 76,
+      "region": "CN",
+      "note": "已做测速筛选，命中率高"
+    },
+    {
+      "id": "vbsky",
+      "name": "vbskycn/iptv",
+      "url": "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
+      "format": "m3u",
+      "priority": 66,
+      "region": "CN",
+      "note": "IPv4 综合源"
+    },
+    {
+      "id": "yuechan",
+      "name": "YueChan/Live",
+      "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+      "format": "m3u",
+      "priority": 62,
+      "region": "CN",
+      "note": "综合源"
+    },
+    {
+      "id": "liuyi",
+      "name": "LiuYi0526/IPTVnew",
+      "url": "https://raw.githubusercontent.com/LiuYi0526/IPTVnew/main/IPTVnews.txt",
+      "format": "txt",
+      "priority": 60,
+      "region": "CN",
+      "note": "含地市台"
+    },
+    {
+      "id": "gitee-jx",
+      "name": "Gitee 江西专项源",
+      "url": "https://gitee.com/cherry-lc/tvshare/raw/master/iptv.txt",
+      "format": "txt",
+      "priority": 58,
+      "region": "JX",
+      "note": "江西地方台专项"
+    },
+    {
+      "id": "yang",
+      "name": "YanG-1989/m3u",
+      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+      "format": "m3u",
+      "priority": 54,
+      "region": "CN",
+      "note": "聚合源"
+    },
+    {
+      "id": "supprise",
+      "name": "Supprise0901/TVBox_live",
+      "url": "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+      "format": "txt",
+      "priority": 64,
+      "region": "CN",
+      "note": "含地市台，更新勤"
+    },
+    {
+      "id": "datashare",
+      "name": "DataShare-duo/IPTV-Source",
+      "url": "https://raw.githubusercontent.com/DataShare-duo/IPTV-Source/main/movie_live.txt",
+      "format": "txt",
+      "priority": 56,
+      "region": "CN",
+      "note": "自动生成综合源"
+    },
+    {
+      "id": "iptv-org",
+      "name": "iptv-org/iptv",
+      "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
+      "format": "m3u",
+      "priority": 46,
+      "region": "INTL",
+      "note": "频道最全，画质参差，作兜底"
+    },
+    {
+      "id": "zwc",
+      "name": "zwc456baby/iptv_alive",
+      "url": "https://raw.githubusercontent.com/zwc456baby/iptv_alive/master/live.m3u",
+      "format": "m3u",
+      "priority": 40,
+      "region": "CN",
+      "note": "备用"
+    }
+  ]
+}
