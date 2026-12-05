@@ -21,6 +21,7 @@ class ProbeResult:
     status: int | None = None
     kind: str = ""
     error: str = ""
+    speed: float = 0.0  # KB/s，仅 TS 直连有意义
 
 
 def probe_one(url: str, timeout: float = 4.0) -> ProbeResult:
@@ -42,7 +43,24 @@ def probe_one(url: str, timeout: float = 4.0) -> ProbeResult:
             if b"#EXTM3U" not in head and url.lower().endswith(".m3u8"):
                 ok = False
                 kind = "bad-playlist"
-            return ProbeResult(url=url, ok=ok, latency=dt, status=r.status, kind=kind)
+            speed = 0.0
+            # TS 直连额外测 0.8 秒下载量，用于识别"能连但码率不够会卡"的源
+            if ok and kind == "raw":
+                t1 = time.perf_counter()
+                got = len(head)
+                try:
+                    while time.perf_counter() - t1 < 0.8:
+                        chunk = r.read(65536)
+                        if not chunk:
+                            break
+                        got += len(chunk)
+                        if got > 512 * 1024:
+                            break
+                except Exception:  # noqa: BLE001
+                    pass
+                el = max(time.perf_counter() - t1, 0.001)
+                speed = round(got / el / 1024, 1)
+            return ProbeResult(url=url, ok=ok, latency=dt, status=r.status, kind=kind, speed=speed)
     except urllib.error.HTTPError as e:
         dt = int((time.perf_counter() - t0) * 1000)
         return ProbeResult(url=url, ok=False, latency=dt, status=e.code, error=f"http-{e.code}")

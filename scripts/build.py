@@ -257,7 +257,7 @@ def write_m3u(path: Path, grouped: dict, order: list[str], logos: dict):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--probe", choices=["off", "loose", "strict"], default="loose")
-    ap.add_argument("--max-per-channel", type=int, default=4)
+    ap.add_argument("--max-per-channel", type=int, default=6)
     ap.add_argument("--max-full", type=int, default=8)
     ap.add_argument("--workers", type=int, default=32)
     ap.add_argument("--timeout", type=float, default=4.0)
@@ -349,6 +349,8 @@ def main():
                     continue
                 e.verified = r.ok if r.kind != "skip" else None
                 e.latency = r.latency if r.ok else None
+                e.kind = r.kind
+                e.speed = r.speed
 
         # 更新健康分
         now = datetime.now(CST).isoformat(timespec="seconds")
@@ -377,7 +379,17 @@ def main():
     logos: dict[str, str] = {}
 
     def pick(es: list[Entry], limit: int):
-        es = sorted(es, key=lambda x: (0 if x.verified else 1, -x.score))
+        # 可用 > 不可用；TS 直连 > HLS；再按实测速度和延迟
+        es = sorted(
+            es,
+            key=lambda x: (
+                0 if x.verified else 1,
+                0 if (getattr(x, "kind", "") == "raw") else 1,
+                -(getattr(x, "speed", 0) or 0),
+                x.latency or 9999,
+                -x.score,
+            ),
+        )
         out: list[Entry] = []
         hosts = set()
         # 优先保证不同 host，避免同一台服务器多线路

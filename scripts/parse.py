@@ -22,6 +22,8 @@ class Entry:
     verified: bool | None = None
     score: float = 0.0
     note: str = ""
+    kind: str = ""
+    speed: float = 0.0
 
 
 ATTR_RE = re.compile(r'([a-zA-Z0-9_-]+)="([^"]*)"')

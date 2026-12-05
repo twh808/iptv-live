@@ -1,37 +1,36 @@
 # IPTV Live · 自动更新的电视直播源
 
 给**影视仓 / TVBox** 用的直播源，每 6 小时自动抓取、去重、测速、分类。
-重点做了**江西赣州本地台**，市级 3 套 + 章贡 + 赣县共 5 个，实测首包 50ms。
+精选只保留**本地实测能播**的频道，重点做了**江西赣州本地台**，市级 3 套 + 章贡 + 赣县共 5 个，实测首包 50ms。
 
 ---
 
 ## 一、订阅地址（复制其中一个）
 
-**首选（国内直连，实测 1.4s，实时回源）**
+**首选（2026-12 实测最快，1.6s）**
 
 ```
-https://gh-proxy.com/https://raw.githubusercontent.com/twh808/iptv-live/main/output/live.txt
+https://gcore.jsdelivr.net/gh/twh808/iptv-live@main/output/live.txt
 ```
 
 **备用线路**
 
 ```
-https://cdn.jsdelivr.net/gh/twh808/iptv-live@main/output/live.txt
-https://raw.githubusercontent.com/twh808/iptv-live/main/output/live.txt
+https://fastly.jsdelivr.net/gh/twh808/iptv-live@main/output/live.txt
 ```
 
-> jsDelivr 有缓存，更新会比实际晚几小时；日常用第一条即可。
-> `ghfast.top`、`raw.gitmirror.com` 2026-12 实测已不可用，别用。
+> 上面这条换成 `live.txt` 即精选。`gh-proxy.com` 2026-12-05 实测已挂，`ghfast.top`、`raw.gitmirror.com` 也不可用，别用。
+> jsDelivr 各节点有缓存，更新会比实际晚几小时。
 
 **m3u 格式**（部分播放器用得上，把上面地址里的 `live.txt` 换成 `live.m3u`）
 
-**全量版**（1575 个频道，含各县市小台，列表较长）
+**全量版**（1650 个频道，含各地市小台，但混有死链）
 
 ```
-https://gh-proxy.com/https://raw.githubusercontent.com/twh808/iptv-live/main/output/live_full.txt
+https://gcore.jsdelivr.net/gh/twh808/iptv-live@main/output/live_full.txt
 ```
 
-> 建议先用 `live.txt`。它只保留央视频道、卫视、赣州、江西、体育、影视、少儿、纪录、新闻、港澳台这几类，打开快、不臃肿。
+> 建议先用 `live.txt`。它是**实测能播**的精选，打开快、点开就有画面。
 
 ---
 
@@ -144,10 +143,10 @@ python scripts/check.py
 ## 六、常见问题
 
 **订阅加载失败 / 一直转圈**
-换一条订阅地址。`raw.githubusercontent.com` 在国内经常超时，优先用 `ghfast.top` 或 `raw.gitmirror.com`。
+换一条订阅地址。`raw.githubusercontent.com` 和 `gh-proxy.com` 在国内经常超时，优先用 `gcore.jsdelivr.net`，不行再试 `fastly.jsdelivr.net`。
 
 **某个台黑屏**
-先切线路。四条都不行说明这个源确实挂了，等下一轮自动更新（最多 6 小时），或者本地跑一次 `--probe strict` 看最新情况。
+先切线路。六条都不行说明这个源确实挂了，等下一轮自动更新（最多 6 小时），或者本地跑一次 `--probe strict` 看最新情况。
 
 **想只保留央视和赣州**
 编辑 `scripts/build.py` 里的 `FEATURED_ALWAYS`，只留 `{"央视频道", "赣州频道"}`。

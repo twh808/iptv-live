@@ -94,6 +94,24 @@
       "note": "自动生成综合源"
     },
     {
+      "id": "shanzhibulin",
+      "name": "shanzhibulin/TV",
+      "url": "https://raw.githubusercontent.com/shanzhibulin/TV/main/iptv.txt",
+      "format": "txt",
+      "priority": 50,
+      "region": "CN",
+      "note": "地市台较多"
+    },
+    {
+      "id": "kimentanm",
+      "name": "Kimentanm/aptv",
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "format": "m3u",
+      "priority": 52,
+      "region": "CN",
+      "note": "整理过的综合源"
+    },
+    {
       "id": "iptv-org",
       "name": "iptv-org/iptv",
       "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
