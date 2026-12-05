@@ -46,7 +46,7 @@ jobs:
         run: |
           python scripts/build.py \
             --probe "$PROBE_MODE" \
-            --max-per-channel 4 \
+            --max-per-channel 6 \
             --max-full 8 \
             --workers 64 \
             --timeout 3
