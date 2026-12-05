@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 23:42:55",
+  "updated": "2026-12-05 23:58:18",
   "channels": 1650,
   "channels_featured": 164,
   "lines_full": 3236,
@@ -33,96 +33,96 @@
       "ok": true,
       "mode": "live",
       "count": 94,
-      "seconds": 0.0
+      "seconds": 0.2
     },
     {
       "id": "guovin",
       "ok": true,
       "mode": "live",
       "count": 1619,
-      "seconds": 0.0
+      "seconds": 0.2
     },
     {
       "id": "vbsky",
       "ok": true,
       "mode": "live",
       "count": 312,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "yuechan",
       "ok": true,
       "mode": "live",
       "count": 96,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "liuyi",
       "ok": true,
       "mode": "live",
       "count": 256,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "gitee-jx",
       "ok": true,
       "mode": "live",
       "count": 602,
-      "seconds": 7.2
+      "seconds": 6.1
     },
     {
       "id": "yang",
       "ok": true,
       "mode": "live",
       "count": 123,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "supprise",
       "ok": true,
       "mode": "live",
       "count": 937,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "datashare",
       "ok": true,
       "mode": "live",
       "count": 442,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "shanzhibulin",
       "ok": true,
       "mode": "live",
       "count": 279,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "kimentanm",
       "ok": true,
       "mode": "live",
       "count": 120,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "iptv-org",
       "ok": true,
       "mode": "live",
       "count": 518,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "zwc",
       "ok": true,
       "mode": "live",
       "count": 30,
-      "seconds": 0.0
+      "seconds": 0.1
     }
   ],
   "probe": {
     "mode": "off",
     "active": false
   },
-  "build_seconds": 7.7
+  "build_seconds": 7.9
 }
