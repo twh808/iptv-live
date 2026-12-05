@@ -470,7 +470,11 @@ def main():
     for g in order:
         items = grouped_main.get(g) or []
         if whitelist:
-            items = [x for x in items if x[0] in whitelist or x[0] in pinned_names]
+            # 白名单兜底 + 本次探测通过的新频道也放行，保证源里新增的台能自动进来
+            items = [
+                x for x in items
+                if x[0] in whitelist or x[0] in pinned_names or alive_map.get(x[0])
+            ]
         if not items:
             continue
         if g in FEATURED_ALWAYS:
