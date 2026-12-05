@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       probe:
-        description: "探测模式"
+        description: "探测模式（off 最快，loose 会额外测速）"
         required: false
-        default: "loose"
+        default: "off"
         type: choice
         options: [off, loose, strict]
   push:
@@ -42,7 +42,7 @@ jobs:
 
       - name: 构建直播源
         env:
-          PROBE_MODE: ${{ github.event.inputs.probe || 'loose' }}
+          PROBE_MODE: ${{ github.event.inputs.probe || 'off' }}
         run: |
           python scripts/build.py \
             --probe "$PROBE_MODE" \
