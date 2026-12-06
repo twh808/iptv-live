@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 08:57:53",
+  "updated": "2026-12-06 09:00:29",
   "channels": 1648,
   "channels_featured": 163,
   "lines_full": 3179,
@@ -33,7 +33,7 @@
       "ok": true,
       "mode": "live",
       "count": 94,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "id": "guovin",
@@ -68,7 +68,7 @@
       "ok": true,
       "mode": "live",
       "count": 602,
-      "seconds": 4.4
+      "seconds": 6.9
     },
     {
       "id": "yang",
@@ -124,5 +124,5 @@
     "mode": "off",
     "active": false
   },
-  "build_seconds": 6.1
+  "build_seconds": 8.1
 }
