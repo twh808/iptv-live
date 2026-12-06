@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-06 13:21:24",
-  "channels": 1644,
-  "channels_featured": 163,
-  "lines_full": 3176,
+  "updated": "2026-12-06 23:02:20",
+  "channels": 1642,
+  "channels_featured": 161,
+  "lines_full": 3169,
   "groups": {
     "央视频道": 29,
-    "卫视频道": 45,
+    "卫视频道": 44,
     "赣州频道": 5,
     "体育频道": 8,
-    "影视剧场": 28,
+    "影视剧场": 27,
     "少儿频道": 11,
     "纪录频道": 4,
     "新闻频道": 30,
     "港澳台": 3
   },
   "groups_full": {
-    "央视频道": 35,
-    "卫视频道": 47,
+    "央视频道": 34,
+    "卫视频道": 46,
     "赣州频道": 5,
     "江西频道": 15,
     "体育频道": 33,
-    "影视剧场": 163,
+    "影视剧场": 162,
     "少儿频道": 32,
     "纪录频道": 9,
-    "新闻频道": 122,
+    "新闻频道": 123,
     "港澳台": 11,
     "其他频道": 1172
   },
@@ -40,13 +40,13 @@
       "ok": true,
       "mode": "live",
       "count": 1619,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "id": "vbsky",
       "ok": true,
       "mode": "live",
-      "count": 326,
+      "count": 313,
       "seconds": 0.1
     },
     {
@@ -54,7 +54,7 @@
       "ok": true,
       "mode": "live",
       "count": 96,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "liuyi",
@@ -68,7 +68,7 @@
       "ok": true,
       "mode": "live",
       "count": 602,
-      "seconds": 4.4
+      "seconds": 7.0
     },
     {
       "id": "yang",
@@ -82,14 +82,14 @@
       "ok": true,
       "mode": "live",
       "count": 918,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "id": "datashare",
       "ok": true,
       "mode": "live",
-      "count": 442,
-      "seconds": 0.1
+      "count": 428,
+      "seconds": 0.2
     },
     {
       "id": "shanzhibulin",
@@ -124,5 +124,5 @@
     "mode": "off",
     "active": false
   },
-  "build_seconds": 6.1
+  "build_seconds": 8.7
 }
