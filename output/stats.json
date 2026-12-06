@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-06 07:43:08",
-  "channels": 1655,
+  "updated": "2026-12-06 08:51:16",
+  "channels": 1656,
   "channels_featured": 164,
-  "lines_full": 3241,
+  "lines_full": 3243,
   "groups": {
     "央视频道": 29,
     "卫视频道": 45,
@@ -25,7 +25,7 @@
     "纪录频道": 9,
     "新闻频道": 123,
     "港澳台": 11,
-    "其他频道": 1174
+    "其他频道": 1175
   },
   "sources": [
     {
@@ -47,14 +47,14 @@
       "ok": true,
       "mode": "live",
       "count": 337,
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "id": "yuechan",
       "ok": true,
       "mode": "live",
       "count": 96,
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "id": "liuyi",
@@ -68,14 +68,14 @@
       "ok": true,
       "mode": "live",
       "count": 602,
-      "seconds": 5.1
+      "seconds": 7.8
     },
     {
       "id": "yang",
       "ok": true,
       "mode": "live",
       "count": 123,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "supprise",
@@ -89,27 +89,27 @@
       "ok": true,
       "mode": "live",
       "count": 442,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "id": "shanzhibulin",
       "ok": true,
       "mode": "live",
       "count": 279,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "id": "kimentanm",
       "ok": true,
       "mode": "live",
       "count": 120,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "iptv-org",
       "ok": true,
       "mode": "live",
-      "count": 518,
+      "count": 520,
       "seconds": 0.1
     },
     {
@@ -117,12 +117,12 @@
       "ok": true,
       "mode": "live",
       "count": 29,
-      "seconds": 0.1
+      "seconds": 0.0
     }
   ],
   "probe": {
     "mode": "off",
     "active": false
   },
-  "build_seconds": 6.4
+  "build_seconds": 8.9
 }
