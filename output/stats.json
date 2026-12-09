@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-09 06:57:06",
+  "updated": "2026-12-09 17:02:36",
   "channels": 1653,
-  "channels_featured": 161,
-  "lines_full": 3196,
+  "channels_featured": 160,
+  "lines_full": 3199,
   "groups": {
-    "央视频道": 28,
+    "央视频道": 27,
     "卫视频道": 45,
     "赣州频道": 5,
     "体育频道": 8,
@@ -15,7 +15,7 @@
     "港澳台": 3
   },
   "groups_full": {
-    "央视频道": 36,
+    "央视频道": 37,
     "卫视频道": 49,
     "赣州频道": 5,
     "江西频道": 15,
@@ -23,9 +23,9 @@
     "影视剧场": 165,
     "少儿频道": 33,
     "纪录频道": 9,
-    "新闻频道": 122,
+    "新闻频道": 123,
     "港澳台": 11,
-    "其他频道": 1175
+    "其他频道": 1173
   },
   "sources": [
     {
@@ -40,13 +40,13 @@
       "ok": true,
       "mode": "live",
       "count": 1619,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "id": "vbsky",
       "ok": true,
       "mode": "live",
-      "count": 334,
+      "count": 330,
       "seconds": 0.1
     },
     {
@@ -68,21 +68,21 @@
       "ok": true,
       "mode": "live",
       "count": 602,
-      "seconds": 4.9
+      "seconds": 6.8
     },
     {
       "id": "yang",
       "ok": true,
       "mode": "live",
       "count": 123,
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "id": "supprise",
       "ok": true,
       "mode": "live",
-      "count": 1250,
-      "seconds": 0.1
+      "count": 1186,
+      "seconds": 0.3
     },
     {
       "id": "datashare",
@@ -96,7 +96,7 @@
       "ok": true,
       "mode": "live",
       "count": 279,
-      "seconds": 0.2
+      "seconds": 1.2
     },
     {
       "id": "kimentanm",
@@ -110,7 +110,7 @@
       "ok": true,
       "mode": "live",
       "count": 525,
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "id": "zwc",
@@ -124,5 +124,5 @@
     "mode": "off",
     "active": false
   },
-  "build_seconds": 6.6
+  "build_seconds": 9.7
 }
