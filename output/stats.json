@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-21 11:37:02",
-  "channels": 1654,
-  "channels_featured": 160,
-  "lines_full": 3215,
+  "updated": "2026-12-21 21:59:10",
+  "channels": 1642,
+  "channels_featured": 158,
+  "lines_full": 3204,
   "groups": {
     "央视频道": 27,
-    "卫视频道": 45,
+    "卫视频道": 44,
     "赣州频道": 5,
     "体育频道": 8,
-    "影视剧场": 27,
+    "影视剧场": 26,
     "少儿频道": 11,
     "纪录频道": 4,
     "新闻频道": 30,
@@ -16,16 +16,16 @@
   },
   "groups_full": {
     "央视频道": 40,
-    "卫视频道": 49,
+    "卫视频道": 48,
     "赣州频道": 5,
     "江西频道": 15,
     "体育频道": 33,
-    "影视剧场": 164,
-    "少儿频道": 34,
+    "影视剧场": 160,
+    "少儿频道": 33,
     "纪录频道": 9,
-    "新闻频道": 123,
+    "新闻频道": 122,
     "港澳台": 11,
-    "其他频道": 1171
+    "其他频道": 1166
   },
   "sources": [
     {
@@ -33,28 +33,28 @@
       "ok": true,
       "mode": "live",
       "count": 94,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "id": "guovin",
       "ok": true,
       "mode": "live",
       "count": 1619,
-      "seconds": 0.0
+      "seconds": 0.2
     },
     {
       "id": "vbsky",
       "ok": true,
       "mode": "live",
-      "count": 331,
-      "seconds": 0.0
+      "count": 311,
+      "seconds": 0.1
     },
     {
       "id": "yuechan",
       "ok": true,
       "mode": "live",
       "count": 96,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "liuyi",
@@ -68,61 +68,61 @@
       "ok": true,
       "mode": "live",
       "count": 602,
-      "seconds": 6.9
+      "seconds": 7.6
     },
     {
       "id": "yang",
       "ok": true,
       "mode": "live",
       "count": 123,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "supprise",
       "ok": true,
       "mode": "live",
-      "count": 815,
-      "seconds": 0.0
+      "count": 816,
+      "seconds": 0.2
     },
     {
       "id": "datashare",
       "ok": true,
       "mode": "live",
-      "count": 467,
-      "seconds": 0.1
+      "count": 436,
+      "seconds": 0.2
     },
     {
       "id": "shanzhibulin",
       "ok": true,
       "mode": "live",
       "count": 279,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "id": "kimentanm",
       "ok": true,
       "mode": "live",
       "count": 122,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "iptv-org",
       "ok": true,
       "mode": "live",
       "count": 527,
-      "seconds": 0.0
+      "seconds": 0.2
     },
     {
       "id": "zwc",
       "ok": true,
       "mode": "live",
       "count": 30,
-      "seconds": 0.0
+      "seconds": 0.1
     }
   ],
   "probe": {
     "mode": "off",
     "active": false
   },
-  "build_seconds": 7.6
+  "build_seconds": 9.4
 }
