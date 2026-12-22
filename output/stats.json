@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22 21:20:13",
-  "channels": 1645,
-  "channels_featured": 158,
-  "lines_full": 3208,
+  "updated": "2026-12-23 06:41:33",
+  "channels": 1647,
+  "channels_featured": 159,
+  "lines_full": 3211,
   "groups": {
     "央视频道": 27,
-    "卫视频道": 44,
+    "卫视频道": 45,
     "赣州频道": 5,
     "体育频道": 8,
     "影视剧场": 26,
@@ -16,16 +16,16 @@
   },
   "groups_full": {
     "央视频道": 38,
-    "卫视频道": 47,
+    "卫视频道": 48,
     "赣州频道": 5,
     "江西频道": 15,
     "体育频道": 33,
-    "影视剧场": 163,
+    "影视剧场": 161,
     "少儿频道": 34,
     "纪录频道": 9,
     "新闻频道": 122,
     "港澳台": 11,
-    "其他频道": 1168
+    "其他频道": 1171
   },
   "sources": [
     {
@@ -46,8 +46,8 @@
       "id": "vbsky",
       "ok": true,
       "mode": "live",
-      "count": 317,
-      "seconds": 0.0
+      "count": 325,
+      "seconds": 0.1
     },
     {
       "id": "yuechan",
@@ -68,7 +68,7 @@
       "ok": true,
       "mode": "live",
       "count": 602,
-      "seconds": 5.8
+      "seconds": 7.0
     },
     {
       "id": "yang",
@@ -81,7 +81,7 @@
       "id": "supprise",
       "ok": true,
       "mode": "live",
-      "count": 785,
+      "count": 784,
       "seconds": 0.1
     },
     {
@@ -110,7 +110,7 @@
       "ok": true,
       "mode": "live",
       "count": 529,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "zwc",
@@ -124,5 +124,5 @@
     "mode": "off",
     "active": false
   },
-  "build_seconds": 6.8
+  "build_seconds": 8.1
 }
