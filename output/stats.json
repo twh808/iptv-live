@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-23 12:27:10",
+  "updated": "2026-12-23 20:58:39",
   "channels": 1643,
-  "channels_featured": 159,
-  "lines_full": 3198,
+  "channels_featured": 158,
+  "lines_full": 3202,
   "groups": {
     "央视频道": 27,
-    "卫视频道": 45,
+    "卫视频道": 44,
     "赣州频道": 5,
     "体育频道": 8,
     "影视剧场": 26,
@@ -16,7 +16,7 @@
   },
   "groups_full": {
     "央视频道": 36,
-    "卫视频道": 48,
+    "卫视频道": 47,
     "赣州频道": 5,
     "江西频道": 15,
     "体育频道": 33,
@@ -25,7 +25,7 @@
     "纪录频道": 9,
     "新闻频道": 122,
     "港澳台": 11,
-    "其他频道": 1169
+    "其他频道": 1170
   },
   "sources": [
     {
@@ -46,7 +46,7 @@
       "id": "vbsky",
       "ok": true,
       "mode": "live",
-      "count": 321,
+      "count": 319,
       "seconds": 0.0
     },
     {
@@ -54,28 +54,28 @@
       "ok": true,
       "mode": "live",
       "count": 96,
-      "seconds": 0.0
+      "seconds": 0.2
     },
     {
       "id": "liuyi",
       "ok": true,
       "mode": "live",
       "count": 256,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "id": "gitee-jx",
       "ok": true,
       "mode": "live",
       "count": 602,
-      "seconds": 6.2
+      "seconds": 9.2
     },
     {
       "id": "yang",
       "ok": true,
       "mode": "live",
       "count": 123,
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "id": "supprise",
@@ -88,7 +88,7 @@
       "id": "datashare",
       "ok": true,
       "mode": "live",
-      "count": 480,
+      "count": 503,
       "seconds": 0.1
     },
     {
@@ -109,7 +109,7 @@
       "id": "iptv-org",
       "ok": true,
       "mode": "live",
-      "count": 527,
+      "count": 528,
       "seconds": 0.1
     },
     {
@@ -124,5 +124,5 @@
     "mode": "off",
     "active": false
   },
-  "build_seconds": 7.1
+  "build_seconds": 10.3
 }
