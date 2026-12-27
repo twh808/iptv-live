@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-27 11:52:26",
-  "channels": 1644,
-  "channels_featured": 160,
-  "lines_full": 3188,
+  "updated": "2026-12-27 20:31:03",
+  "channels": 1646,
+  "channels_featured": 159,
+  "lines_full": 3191,
   "groups": {
     "央视频道": 28,
     "卫视频道": 44,
     "赣州频道": 5,
     "体育频道": 8,
-    "影视剧场": 27,
+    "影视剧场": 26,
     "少儿频道": 11,
     "纪录频道": 4,
     "新闻频道": 30,
@@ -20,12 +20,12 @@
     "赣州频道": 5,
     "江西频道": 15,
     "体育频道": 33,
-    "影视剧场": 164,
-    "少儿频道": 33,
+    "影视剧场": 163,
+    "少儿频道": 34,
     "纪录频道": 9,
-    "新闻频道": 122,
+    "新闻频道": 121,
     "港澳台": 11,
-    "其他频道": 1166
+    "其他频道": 1169
   },
   "sources": [
     {
@@ -40,55 +40,55 @@
       "ok": true,
       "mode": "live",
       "count": 1619,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "vbsky",
       "ok": true,
       "mode": "live",
-      "count": 304,
-      "seconds": 0.0
+      "count": 299,
+      "seconds": 0.1
     },
     {
       "id": "yuechan",
       "ok": true,
       "mode": "live",
       "count": 96,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "liuyi",
       "ok": true,
       "mode": "live",
       "count": 256,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "id": "gitee-jx",
       "ok": true,
       "mode": "live",
       "count": 602,
-      "seconds": 6.1
+      "seconds": 8.3
     },
     {
       "id": "yang",
       "ok": true,
       "mode": "live",
       "count": 123,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "supprise",
       "ok": true,
       "mode": "live",
-      "count": 767,
-      "seconds": 0.1
+      "count": 769,
+      "seconds": 0.2
     },
     {
       "id": "datashare",
       "ok": true,
       "mode": "live",
-      "count": 424,
+      "count": 476,
       "seconds": 0.1
     },
     {
@@ -96,14 +96,14 @@
       "ok": true,
       "mode": "live",
       "count": 279,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "id": "kimentanm",
       "ok": true,
       "mode": "live",
       "count": 122,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "iptv-org",
@@ -124,5 +124,5 @@
     "mode": "off",
     "active": false
   },
-  "build_seconds": 7.0
+  "build_seconds": 10.3
 }
