@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-28 12:18:16",
-  "channels": 1644,
+  "updated": "2026-12-28 23:21:44",
+  "channels": 1645,
   "channels_featured": 159,
-  "lines_full": 3196,
+  "lines_full": 3199,
   "groups": {
     "央视频道": 27,
     "卫视频道": 45,
@@ -25,7 +25,7 @@
     "纪录频道": 9,
     "新闻频道": 122,
     "港澳台": 11,
-    "其他频道": 1166
+    "其他频道": 1167
   },
   "sources": [
     {
@@ -33,28 +33,28 @@
       "ok": true,
       "mode": "live",
       "count": 94,
-      "seconds": 0.1
+      "seconds": 0.3
     },
     {
       "id": "guovin",
       "ok": true,
-      "mode": "live",
+      "mode": "cache",
       "count": 1619,
-      "seconds": 0.2
+      "seconds": 0.0
     },
     {
       "id": "vbsky",
       "ok": true,
       "mode": "live",
-      "count": 308,
-      "seconds": 0.2
+      "count": 303,
+      "seconds": 0.1
     },
     {
       "id": "yuechan",
       "ok": true,
       "mode": "live",
       "count": 96,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "id": "liuyi",
@@ -68,61 +68,61 @@
       "ok": true,
       "mode": "live",
       "count": 602,
-      "seconds": 4.9
+      "seconds": 7.1
     },
     {
       "id": "yang",
       "ok": true,
       "mode": "live",
       "count": 123,
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "id": "supprise",
       "ok": true,
       "mode": "live",
-      "count": 727,
-      "seconds": 0.1
+      "count": 728,
+      "seconds": 0.3
     },
     {
       "id": "datashare",
       "ok": true,
-      "mode": "live",
+      "mode": "cache",
       "count": 476,
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "id": "shanzhibulin",
       "ok": true,
-      "mode": "live",
+      "mode": "cache",
       "count": 279,
-      "seconds": 0.2
+      "seconds": 0.0
     },
     {
       "id": "kimentanm",
       "ok": true,
       "mode": "live",
       "count": 122,
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "id": "iptv-org",
       "ok": true,
       "mode": "live",
       "count": 527,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "id": "zwc",
       "ok": true,
       "mode": "live",
       "count": 1,
-      "seconds": 0.1
+      "seconds": 0.0
     }
   ],
   "probe": {
     "mode": "off",
     "active": false
   },
-  "build_seconds": 6.7
+  "build_seconds": 8.7
 }
