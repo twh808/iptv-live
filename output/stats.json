@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29 09:25:22",
-  "channels": 1648,
+  "updated": "2026-12-29 22:24:25",
+  "channels": 1646,
   "channels_featured": 160,
-  "lines_full": 3215,
+  "lines_full": 3199,
   "groups": {
     "央视频道": 28,
     "卫视频道": 45,
@@ -20,12 +20,12 @@
     "赣州频道": 5,
     "江西频道": 15,
     "体育频道": 33,
-    "影视剧场": 163,
+    "影视剧场": 164,
     "少儿频道": 34,
-    "纪录频道": 10,
+    "纪录频道": 9,
     "新闻频道": 122,
     "港澳台": 11,
-    "其他频道": 1167
+    "其他频道": 1165
   },
   "sources": [
     {
@@ -46,7 +46,7 @@
       "id": "vbsky",
       "ok": true,
       "mode": "live",
-      "count": 329,
+      "count": 299,
       "seconds": 0.1
     },
     {
@@ -68,28 +68,28 @@
       "ok": true,
       "mode": "live",
       "count": 602,
-      "seconds": 4.0
+      "seconds": 6.0
     },
     {
       "id": "yang",
       "ok": true,
       "mode": "live",
       "count": 123,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "id": "supprise",
       "ok": true,
       "mode": "live",
-      "count": 732,
-      "seconds": 0.0
+      "count": 734,
+      "seconds": 0.1
     },
     {
       "id": "datashare",
       "ok": true,
       "mode": "live",
-      "count": 492,
-      "seconds": 0.2
+      "count": 454,
+      "seconds": 0.1
     },
     {
       "id": "shanzhibulin",
@@ -124,5 +124,5 @@
     "mode": "off",
     "active": false
   },
-  "build_seconds": 5.3
+  "build_seconds": 7.6
 }
